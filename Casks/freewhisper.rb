@@ -9,8 +9,8 @@
 # brand-new project cannot meet, and a tap updates the same minute a release
 # lands instead of waiting on a review queue.
 cask "freewhisper" do
-  version "0.4.0"
-  sha256 "53990c31f836b17f38aca5e15ba54ec223af6fbf0c5c999653c9a917ee619eec"
+  version "0.5.0"
+  sha256 "2b76944a42878611967220c140e09b842f37dc17d19d819a360c90fe1db5c3e8"
 
   url "https://github.com/calebheinzman/freewhisper/releases/download/v#{version}/FreeWhisper-#{version}.dmg",
       verified: "github.com/calebheinzman/freewhisper/"
